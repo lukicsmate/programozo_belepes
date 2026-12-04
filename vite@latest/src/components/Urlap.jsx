@@ -30,7 +30,7 @@ export default function Urlap() {
     }
     return(
         <>
-        <form onSubmit={handleSubmit} onReset={handleReset}>
+        <form onSubmit={handleSubmit} onReset={handleReset} action="#" method="post">
             <fieldset>
                 <legend>Login</legend>
                 <p>User Name*</p>
